@@ -22,8 +22,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "GoogleMaps",
-      url: "https://dl.google.com/geosdk/swiftpm/11.4.0/GoogleMaps_3p.xcframework.zip",
-      checksum: "9faa3c5722517ed6cc319836f8fc2e07ad34dd83f343019526cf94d7c8197b2e"
+      url: "https://dl.google.com/geosdk/swiftpm/11.5.0/GoogleMaps_3p.xcframework.zip",
+      checksum: "89d1f700c92a4b124cbdaba89f57112b548ae4725b1dfe0556cd39e0e94aabb6"
     ),
     .target(
       name: "GoogleMapsTarget",
